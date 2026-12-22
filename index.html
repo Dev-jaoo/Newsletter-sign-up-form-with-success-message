@@ -17,8 +17,8 @@
 
 <body>
 
-    <main>
-        <div class="container-flex">
+    <main class="container">
+        <div class="container-flex" id="formNews-letter">
             <div class="container-flex_left">
                 <h1>Stay updated!</h1>
                 <p>
@@ -29,7 +29,7 @@
                     <li>Measuring to ensure updates are a success</li>
                     <li>And much more!</li>
                 </ul>
-                <form action="#">
+                <form action="#" id="form">
                     <div>
                         <label for="email">Email address</label>
                         <span class="container-flex_left_error">Valid email required</span>
@@ -46,19 +46,30 @@
                 </picture>
             </div>
         </div>
+
+        <section>
+            <div class="message" id="successMessage" style="display: none;">
+                <div>
+                    <div>
+                        <img src="./assets/images/icon-success.svg" alt="">
+                    </div>
+
+                    <h1>Thanks for subscribing!</h1>
+
+                    <p>
+                        A confirmation email has been sent to <span class="emailValue">ash@loremcompany.com</span>.
+                        Please open it and click the button inside to confirm your subscription.
+                    </p>
+
+                    <button type="button" id="btn-dismiss">
+                        Dismiss message
+                    </button>
+                </div>
+            </div>
+        </section>
     </main>
 
 
-    <!-- Success message start -->
-
-    <!-- Thanks for subscribing!
-
-    A confirmation email has been sent to ash@loremcompany.com.
-    Please open it and click the button inside to confirm your subscription.
-
-    Dismiss message -->
-
-    <!-- Success message end -->
 
     <!-- <footer class="attribution">
         Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.

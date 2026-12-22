@@ -23,11 +23,11 @@ body{
 }
 
 
-main{
+.container{
     margin: 0 auto;
     max-width: 1440px;
     width: 100%;
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -120,9 +120,11 @@ main{
     border: 2px solid hsl(4, 100%, 67%);
     background-color: hsl(5, 71%, 90%);
     color: hsl(4, 100%, 67%);
+    outline-color: hsl(4, 100%, 67%);
 }
 
-.container-flex_left form button{
+.container-flex_left form button,
+.message button{
     padding: 1.2rem;
     border-radius: .5rem;
     border: 1px solid hsl(234, 29%, 20%);
@@ -132,10 +134,117 @@ main{
     outline: none;
     font-weight: 700;
     font-size: .9rem;
+    transition: ease .5s all;
 }
 
+.container-flex_left form button:hover,
+.message button:hover{
+    transform: scale(1.1);
+    background-color: hsl(4, 100%, 67%);
+    border-color: hsl(4, 100%, 67%);
+}
 
 
 .container-flex_right{
     padding: 1rem;
+}
+
+
+
+
+/* mensagem de sucesso */
+
+.message{
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 2rem;
+    display: flex;
+    padding: 3rem 4rem;
+}
+
+
+.message h1{
+    font-size: 3rem;
+    margin: 2rem 0;
+    line-height: 3rem
+}
+
+.message button{
+    margin: 3rem 0 0 0;
+    width: 100%;
+}
+
+
+
+
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    .container{
+        width: 90%;
+        margin-top: 2rem;
+    }
+
+    .container-flex {
+        margin: 2rem;
+        flex-direction: column;
+        align-items: center;
+        width: auto;
+    }
+
+    .container-flex_right {
+        order: -1;
+    }
+
+    .container-flex_left {
+       padding: 1rem 0;
+    } 
+
+}
+
+
+/* mobile */
+@media (max-width: 767px) {
+
+
+    body{
+        background-color: white;
+    }
+
+    .container {
+        /* width: 90%; */
+        height: auto;
+        min-height: 100vh;
+        align-items: flex-start;
+        padding: 0;
+    }
+    
+    .container-flex {
+        width: 100%;
+        border-radius: 0;
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .container-flex_left {
+        padding: 2rem 1.5rem;
+    }
+
+    .container-flex_left h1 {
+        font-size: 2.5rem;
+    }
+
+    .container-flex_right {
+        padding: 0;
+        background-size: cover;
+        width: 100%;
+    }
+
+    .container-flex_right img {
+        width: 100%;
+    }
+
 }
